@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am Emir Kaan, a software engineer in Istanbul.
+
 <!--
 **emir0kaan/emir0kaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
